@@ -1,6 +1,6 @@
 # krm-devops-poc
 
-Phase 1: a small **Vue 3** + **Node (Express)** todo app for local development. Phase 2 (separate iteration) will add Laravel, Quasar, GitHub, AWS CodePipeline, S3-hosted frontends per environment, and Terraform-defined infrastructure including blue-green deploys for QA/Prod.
+Phase 1: a small **Vue 3** + **Node (Express)** todo app for local development. The repo is on **GitHub**. Phase 2 will add Laravel, Quasar, AWS CodePipeline, S3-hosted frontends per environment (Option A layout), and Terraform-defined infrastructure including blue-green deploys for QA/Prod (simple deploy for `dev`).
 
 ## Prerequisites
 
@@ -49,7 +49,7 @@ Todos are stored **in memory**; restarting the API clears them.
 
 ## Git branch strategy (Phase 2 pipelines)
 
-Align long-lived branches with AWS targets:
+Use **`dev`**, **`qa`**, and **`prod`** on GitHub and align them with AWS targets:
 
 | Branch | Frontend (S3 prefix / bucket) | Backend |
 |--------|--------------------------------|---------|
