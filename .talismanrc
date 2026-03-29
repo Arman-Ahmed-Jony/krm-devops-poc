@@ -1,0 +1,10 @@
+version: "1.0"
+fileignoreconfig:
+  - filename: terraform/.terraform.lock.hcl
+    ignore_detectors: [filecontent]
+  - filename: backend/package-lock.json
+    ignore_detectors: [filecontent]
+  - filename: frontend/package-lock.json
+    ignore_detectors: [filecontent]
+  - filename: frontend/src/App.vue
+    checksum: 18d37855cc70a727a8654ef18fc20abd1c0df9f5c6f307a3562390ac677ff8ab
